@@ -1,0 +1,77 @@
+/* Transactions 页面样式 */
+
+.transactions-page {
+  padding-bottom: 20px;
+}
+
+.page-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #333;
+}
+
+/* 筛选栏 */
+.filter-bar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.filter-select,
+.filter-month {
+  padding: 8px 12px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  font-size: 13px;
+  background: #fff;
+  color: #333;
+}
+
+.filter-select:focus,
+.filter-month:focus {
+  outline: none;
+  border-color: #4CAF50;
+}
+
+/* 清除筛选按钮 */
+.clear-filters-btn {
+  background: #f5f5f5;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 16px;
+  font-size: 12px;
+  color: #999;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+
+.clear-filters-btn:active {
+  background: #eee;
+}
+
+/* 列表 */
+.transaction-list {
+  margin-top: 8px;
+}
+
+/* 加载和空状态 */
+.loading,
+.empty-state {
+  text-align: center;
+  padding: 60px 0;
+  color: #999;
+}
+
+.empty-state p {
+  margin-bottom: 12px;
+}
+
+/* 列表底部 */
+.list-footer {
+  text-align: center;
+  padding: 16px;
+  color: #bbb;
+  font-size: 13px;
+}

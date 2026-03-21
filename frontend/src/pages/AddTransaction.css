@@ -1,0 +1,153 @@
+/* AddTransaction 页面样式 */
+
+.add-transaction {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.page-title {
+  font-size: 24px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* 类型切换 */
+.type-tabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.type-tab {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #eee;
+  border-radius: 12px;
+  background: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.type-tab:active {
+  transform: scale(0.97);
+}
+
+.type-tab.expense.active {
+  border-color: #FF5722;
+  color: #FF5722;
+  background: #FFF3E0;
+}
+
+.type-tab.income.active {
+  border-color: #4CAF50;
+  color: #4CAF50;
+  background: #E8F5E9;
+}
+
+/* 金额输入 */
+.amount-input-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 28px;
+}
+
+.currency-symbol {
+  font-size: 36px;
+  font-weight: 700;
+  color: #333;
+  margin-right: 4px;
+}
+
+.amount-input {
+  font-size: 48px;
+  font-weight: 700;
+  border: none;
+  outline: none;
+  width: 200px;
+  text-align: center;
+  color: #333;
+  background: transparent;
+}
+
+.amount-input::placeholder {
+  color: #ccc;
+}
+
+/* 表单区块 */
+.form-section {
+  margin-bottom: 20px;
+}
+
+.section-label {
+  display: block;
+  font-size: 13px;
+  color: #999;
+  margin-bottom: 10px;
+}
+
+/* 日期输入 */
+.date-input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  font-size: 15px;
+  color: #333;
+  background: #fafafa;
+  box-sizing: border-box;
+}
+
+/* 备注输入 */
+.remark-input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  font-size: 15px;
+  color: #333;
+  background: #fafafa;
+  resize: none;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+.remark-input:focus {
+  outline: none;
+  border-color: #4CAF50;
+}
+
+/* 提交按钮 */
+.submit-btn {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 14px;
+  font-size: 17px;
+  font-weight: 700;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-top: 10px;
+}
+
+.submit-btn:active {
+  transform: scale(0.98);
+}
+
+.submit-btn.expense {
+  background: linear-gradient(135deg, #FF5722, #E64A19);
+}
+
+.submit-btn.income {
+  background: linear-gradient(135deg, #4CAF50, #2E7D32);
+}
+
+.submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

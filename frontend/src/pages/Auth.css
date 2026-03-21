@@ -1,0 +1,125 @@
+/* Auth 页面样式 */
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: linear-gradient(180deg, #f5f5f5 0%, #fff 100%);
+}
+
+.auth-logo {
+  font-size: 64px;
+  margin-bottom: 12px;
+}
+
+.auth-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #333;
+  margin: 0 0 4px 0;
+}
+
+.auth-subtitle {
+  font-size: 14px;
+  color: #999;
+  margin: 0 0 30px 0;
+}
+
+/* 切换 tabs */
+.auth-tabs {
+  display: flex;
+  gap: 0;
+  margin-bottom: 24px;
+  background: #eee;
+  border-radius: 10px;
+  padding: 4px;
+}
+
+.auth-tab {
+  padding: 10px 28px;
+  border: none;
+  background: transparent;
+  font-size: 15px;
+  font-weight: 600;
+  color: #999;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: all 0.2s;
+}
+
+.auth-tab.active {
+  background: #fff;
+  color: #4CAF50;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* 表单 */
+.auth-form {
+  width: 100%;
+  max-width: 320px;
+}
+
+.auth-input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  font-size: 15px;
+  margin-bottom: 12px;
+  background: #fff;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+
+.auth-input:focus {
+  outline: none;
+  border-color: #4CAF50;
+}
+
+.auth-input::placeholder {
+  color: #ccc;
+}
+
+.auth-error {
+  color: #FF5722;
+  font-size: 13px;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.auth-submit {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #4CAF50, #2E7D32);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-top: 4px;
+}
+
+.auth-submit:active {
+  transform: scale(0.98);
+}
+
+.auth-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* 跳过按钮 */
+.skip-btn {
+  margin-top: 24px;
+  background: none;
+  border: none;
+  font-size: 13px;
+  color: #bbb;
+  cursor: pointer;
+  text-decoration: underline;
+}
