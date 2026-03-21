@@ -1,0 +1,92 @@
+/* TransactionItem 组件样式 */
+
+.transaction-item {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.transaction-item:active {
+  transform: scale(0.98);
+  background: #fafafa;
+}
+
+/* 类别图标 */
+.transaction-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* 中间信息 */
+.transaction-info {
+  flex: 1;
+  margin-left: 12px;
+  overflow: hidden;
+}
+
+.transaction-category {
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.transaction-remark {
+  font-size: 13px;
+  color: #999;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.transaction-date {
+  font-size: 12px;
+  color: #bbb;
+  margin-top: 2px;
+}
+
+/* 右侧金额 */
+.transaction-amount {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.amount {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.amount.income {
+  color: #4CAF50;
+}
+
+.amount.expense {
+  color: #FF5722;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  font-size: 14px;
+  opacity: 0.5;
+  transition: opacity 0.2s;
+}
+
+.delete-btn:hover {
+  opacity: 1;
+}
