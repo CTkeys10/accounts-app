@@ -2,7 +2,7 @@
 
 **版本**：v1.0  
 **更新日期**：2026-03-21  
-**基础路径**：`/api/v1`
+**基础路径**：`/api`
 
 ---
 
@@ -22,7 +22,7 @@
 ### 1.1 用户注册
 
 ```
-POST /api/v1/auth/register
+POST /api/auth/register
 ```
 
 **请求体**：
@@ -55,7 +55,7 @@ POST /api/v1/auth/register
 ### 1.2 用户登录
 
 ```
-POST /api/v1/auth/login
+POST /api/auth/login
 ```
 
 **请求体**：
@@ -92,7 +92,7 @@ POST /api/v1/auth/login
 ### 1.3 用户登出
 
 ```
-POST /api/v1/auth/logout
+POST /api/auth/logout
 ```
 
 **请求头**：
@@ -113,7 +113,7 @@ Authorization: Bearer <token>
 ### 1.4 获取当前用户信息
 
 ```
-GET /api/v1/auth/me
+GET /api/auth/me
 ```
 
 **请求头**：
@@ -142,7 +142,7 @@ Authorization: Bearer <token>
 ### 2.1 获取账单列表
 
 ```
-GET /api/v1/transactions
+GET /api/transactions
 ```
 
 **请求头**：
@@ -197,7 +197,7 @@ Authorization: Bearer <token>
 ### 2.2 获取账单详情
 
 ```
-GET /api/v1/transactions/:id
+GET /api/transactions/:id
 ```
 
 **响应（200）**：

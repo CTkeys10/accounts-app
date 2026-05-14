@@ -320,6 +320,27 @@ describe('账单接口', () => {
       expect(res.status).toBe(400);
       expect(res.body.error).toBe('类型必须为 income 或 expense');
     });
+
+
+    it('更新为不存在的类别时应返回错误', async () => {
+      const res = await request(app)
+        .put(`/api/transactions/${transactionId}`)
+        .set('Authorization', `Bearer ${authToken}`)
+        .send({ category_id: 99999 });
+
+      expect(res.status).toBe(400);
+      expect(res.body.error).toBe('指定的类别不存在');
+    });
+
+    it('类别与账单类型不匹配时应返回错误', async () => {
+      const res = await request(app)
+        .put(`/api/transactions/${transactionId}`)
+        .set('Authorization', `Bearer ${authToken}`)
+        .send({ category_id: incomeCatId });
+
+      expect(res.status).toBe(400);
+      expect(res.body.error).toBe('类别与账单类型不匹配');
+    });
   });
 
   describe('DELETE /api/transactions/:id', () => {
