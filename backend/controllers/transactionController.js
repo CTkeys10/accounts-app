@@ -134,6 +134,18 @@ function updateTransaction(req, res, next) {
       return res.status(400).json({ error: '金额必须大于0' });
     }
 
+    if (category_id !== undefined) {
+      const category = db.prepare('SELECT id, type FROM categories WHERE id = ?').get(category_id);
+      if (!category) {
+        return res.status(400).json({ error: '指定的类别不存在' });
+      }
+
+      const nextType = type || transaction.type;
+      if (category.type !== nextType) {
+        return res.status(400).json({ error: '类别与账单类型不匹配' });
+      }
+    }
+
     // 更新账单
     db.prepare(`
       UPDATE transactions
